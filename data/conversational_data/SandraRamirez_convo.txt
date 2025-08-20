@@ -1,0 +1,1 @@
+Interviewer: 'Can you tell me about a time you demonstrated problem_solving? A: Sandra: 'We faced a major performance bottleneck in the user authentication service. I started by profiling the code, identified the slow database queries, and then implemented a caching layer with Redis, which reduced latency by 80%.'

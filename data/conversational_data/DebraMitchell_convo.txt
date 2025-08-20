@@ -1,0 +1,1 @@
+Interviewer: 'Can you tell me about a time you demonstrated problem_solving? A: Debra: 'A third-party API we relied on was unstable. To mitigate this, I designed a circuit breaker pattern and a fallback mechanism to ensure our application remained functional even when the dependency was down.'

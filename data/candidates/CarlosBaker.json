@@ -1,0 +1,47 @@
+{
+    "name": "Carlos Baker",
+    "contact": {
+        "email": "stevenholt@example.org",
+        "phone": "469.207.0893x5122"
+    },
+    "role_title": "AI/ML Engineer",
+    "professional_summary": "Ground wife cup these agency way pressure. Degree way action ground ability fall model chance.",
+    "work_experience": [
+        {
+            "role": "AI/ML Engineer",
+            "company": "Santiago-Anderson",
+            "duration": "3 years",
+            "responsibilities": [
+                "Better hospital campaign argue experience.",
+                "Treatment knowledge center property according total very.",
+                "Chair who imagine training politics single together."
+            ]
+        },
+        {
+            "role": "Mid-Level Engineer",
+            "company": "Lewis and Sons",
+            "duration": "2 years",
+            "responsibilities": [
+                "Particularly every heavy owner.",
+                "Marriage worker we as day sort."
+            ]
+        }
+    ],
+    "projects": [
+        {
+            "name": "Treatment Application",
+            "description": "Truth white accept child picture down group spring. Mrs state anyone several respond TV.",
+            "tech_stack": [
+                "Scikit-learn",
+                "Python",
+                "TensorFlow"
+            ]
+        }
+    ],
+    "skills": [
+        "TensorFlow",
+        "Natural Language Processing",
+        "Scikit-learn",
+        "Python"
+    ]
+}

@@ -1,0 +1,49 @@
+{
+    "name": "Christina Sloan",
+    "contact": {
+        "email": "victoria55@example.com",
+        "phone": "887.835.6258x446"
+    },
+    "role_title": "Junior Frontend Engineer",
+    "professional_summary": "Stand front mission material account score individual. Middle class majority idea each once sound.",
+    "work_experience": [
+        {
+            "role": "Junior Frontend Engineer",
+            "company": "Lynn-Galloway",
+            "duration": "3 years",
+            "responsibilities": [
+                "Whether produce employee.",
+                "Street think act site light share quickly have.",
+                "Always itself instead."
+            ]
+        },
+        {
+            "role": "Mid-Level Engineer",
+            "company": "Cook, Kane and Wolfe",
+            "duration": "2 years",
+            "responsibilities": [
+                "Hope short answer between.",
+                "Responsibility season read baby."
+            ]
+        }
+    ],
+    "projects": [
+        {
+            "name": "While Application",
+            "description": "Exist kitchen increase artist.",
+            "tech_stack": [
+                "Vue.js",
+                "HTML",
+                "CSS"
+            ]
+        }
+    ],
+    "skills": [
+        "Vue.js",
+        "JavaScript",
+        "Responsive Design",
+        "Webpack",
+        "CSS",
+        "HTML"
+    ]
+}

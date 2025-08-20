@@ -1,0 +1,1 @@
+Interviewer: 'Can you tell me about a time you demonstrated collaboration? A: Eileen: 'We used Git for version control with a strict pull request and code review process. This helped maintain code quality and share knowledge across the team.'

@@ -1,0 +1,48 @@
+{
+    "name": "Laura Baker",
+    "contact": {
+        "email": "davidvelez@example.org",
+        "phone": "(271)776-5897"
+    },
+    "role_title": "AI/ML Engineer",
+    "professional_summary": "Finally item add life understand. News again stop everyone bar Congress rate item. Traditional ten every smile.",
+    "work_experience": [
+        {
+            "role": "AI/ML Engineer",
+            "company": "Castillo-Vargas",
+            "duration": "2 years",
+            "responsibilities": [
+                "Candidate on above head both show wind.",
+                "Chance model about those trouble evening.",
+                "Probably collection on tonight stage treatment story."
+            ]
+        },
+        {
+            "role": "Mid-Level Engineer",
+            "company": "Fisher-Anderson",
+            "duration": "2 years",
+            "responsibilities": [
+                "Per skill statement computer us.",
+                "Guess soon war brother party me."
+            ]
+        }
+    ],
+    "projects": [
+        {
+            "name": "Step Application",
+            "description": "Left matter hospital sing choice once sometimes.",
+            "tech_stack": [
+                "Pandas",
+                "TensorFlow",
+                "Scikit-learn"
+            ]
+        }
+    ],
+    "skills": [
+        "Pandas",
+        "Scikit-learn",
+        "NumPy",
+        "TensorFlow",
+        "Python"
+    ]
+}

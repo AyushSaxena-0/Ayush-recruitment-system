@@ -1,0 +1,62 @@
+{
+    "Senior Python Developer": {
+        "average_salary": "$113k",
+        "top_skills_in_demand": [
+            "AWS",
+            "Django",
+            "REST APIs",
+            "PostgreSQL"
+        ],
+        "popular_sourcing_channels": [
+            "LinkedIn",
+            "GitHub",
+            "Tech Conferences",
+            "Referrals"
+        ]
+    },
+    "Junior Frontend Engineer": {
+        "average_salary": "$99k",
+        "top_skills_in_demand": [
+            "HTML",
+            "JavaScript",
+            "Webpack",
+            "Vue.js"
+        ],
+        "popular_sourcing_channels": [
+            "LinkedIn",
+            "GitHub",
+            "Tech Conferences",
+            "Referrals"
+        ]
+    },
+    "DevOps Specialist": {
+        "average_salary": "$136k",
+        "top_skills_in_demand": [
+            "Linux",
+            "Kubernetes",
+            "Jenkins",
+            "Grafana"
+        ],
+        "popular_sourcing_channels": [
+            "LinkedIn",
+            "GitHub",
+            "Tech Conferences",
+            "Referrals"
+        ]
+    },
+    "AI/ML Engineer": {
+        "average_salary": "$93k",
+        "top_skills_in_demand": [
+            "NumPy",
+            "TensorFlow",
+            "Natural Language Processing",
+            "Python"
+        ],
+        "popular_sourcing_channels": [
+            "LinkedIn",
+            "GitHub",
+            "Tech Conferences",
+            "Referrals"
+        ]
+    }
+}
